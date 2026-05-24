@@ -1,0 +1,3 @@
+<?php
+// Générateur automatique désactivé. Pour réactiver, décommentez le code PHP ci-dessous.
+// ...

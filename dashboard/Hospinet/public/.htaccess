@@ -1,0 +1,11 @@
+# public/.htaccess
+Options -Indexes
+RewriteEngine On
+
+# Si le fichier ou dossier existe, ne rien faire (servir le fichier directement)
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Sinon, rediriger toutes les requêtes vers index.php
+RewriteRule ^ index.php [QSA,L]

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<!-- Website - www.codingnepalweb.com -->
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Blog - Rv-Lauture-Music</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <!-- Fontawesome CDN Link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+
+<body>
+  <!-- Move to up button -->
+  <div class="scroll-button">
+    <a href="#home"><i class="fas fa-arrow-up"></i></a>
+  </div>
+  <!-- navgaition menu -->
+  <nav>
+    <div class="navbar">
+      <div class="logo"><a href="#">Rvlauture</a></div>
+      <ul class="menu">
+        <li><a href="../index.html#home">Accueil</a></li>
+        <li><a href="./Apropos.html">À Propos</a></li>
+        <li><a href="../index.html#skills">Tournees</a></li>
+        <li><a href="../index.html#services">Services</a></li>
+        <li><a href="./Contact.html">Contact</a></li>
+        <div class="cancel-btn">
+          <i class="fas fa-times"></i>
+        </div>
+      </ul>
+      <div class="media-icons">
+        <a href="https://www.facebook.com/share/1AUUm9N7Dk/?mibextid=wwXIfr"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/rv_lauture_music"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="menu-btn">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+    <!-- En-tête du Blog avec Parallax -->
+    <header class="blog-header py-5 mb-4" style="background-image: url('../Images/background.png'); background-attachment: fixed; height: 400px;">
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-12 text-center">
+                    <h1 class="display-4 text-white" data-aos="fade-up">Technologies Musicales & Culture Moderne</h1>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section Blog avec Cards Bootstrap -->
+    <section class="blog-section py-5">
+        <div class="container">
+            <!-- Filtres de Catégories -->
+            <div class="row mb-4" data-aos="fade-right">
+                <div class="col-12">
+                    <div class="btn-group" role="group">
+                        <button type="button" class="btn btn-outline-primary active" data-filter="all">Tous</button>
+                        <button type="button" class="btn btn-outline-primary" data-filter="tech">Technologie</button>
+                        <button type="button" class="btn btn-outline-primary" data-filter="art">Art</button>
+                        <button type="button" class="btn btn-outline-primary" data-filter="culture">Culture</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Article Tech -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-category="tech">
+                    <div class="card h-100 shadow-sm hover-card">
+                        <img src="../Images/rv7.jpeg" class="card-img-top" alt="Studio de production moderne">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Technologie Musicale</span>
+                            <h5 class="card-title">L'Impact de l'IA dans la Production Musicale</h5>
+                            <p class="card-text">Découvrez comment l'intelligence artificielle révolutionne la création musicale contemporaine...</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">15 Février 2024</small>
+                                <button class="btn btn-sm btn-outline-primary">Lire la suite</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article Art -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100" data-category="art">
+                    <div class="card h-100 shadow-sm hover-card">
+                        <img src="../Images/rv5.jpeg" class="card-img-top" alt="Art numérique">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Art & Innovation</span>
+                            <h5 class="card-title">Fusion entre Art Numérique et Performance</h5>
+                            <p class="card-text">L'art numérique et la musique s'entremêlent pour créer des expériences immersives...</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">12 Février 2024</small>
+                                <button class="btn btn-sm btn-outline-primary">Lire la suite</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article Culture -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200" data-category="culture">
+                    <div class="card h-100 shadow-sm hover-card">
+                        <img src="../Images/rv3.jpeg" class="card-img-top" alt="Culture moderne">
+                        <div class="card-body">
+                            <span class="badge bg-warning mb-2">Culture Moderne</span>
+                            <h5 class="card-title">Les Nouvelles Tendances Culturelles</h5>
+                            <p class="card-text">Exploration des mouvements culturels émergents qui façonnent la scène musicale...</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">10 Février 2024</small>
+                                <button class="btn btn-sm btn-outline-primary">Lire la suite</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/script.js"></script>
+    <script>
+        // Initialisation des animations AOS
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        // Filtrage des articles
+        document.querySelectorAll('[data-filter]').forEach(button => {
+            button.addEventListener('click', function() {
+                const filter = this.getAttribute('data-filter');
+                
+                // Active button styling
+                document.querySelectorAll('[data-filter]').forEach(btn => 
+                    btn.classList.remove('active'));
+                this.classList.add('active');
+
+                // Filter articles
+                document.querySelectorAll('[data-category]').forEach(article => {
+                    if (filter === 'all' || article.getAttribute('data-category') === filter) {
+                        article.style.display = 'block';
+                    } else {
+                        article.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+
+    <style>
+        /* Styles personnalisés */
+        .blog-header {
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .blog-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .hover-card {
+            transition: transform 0.3s ease;
+        }
+
+        .hover-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .navbar {
+            background: rgba(0, 0, 0, 0.8) !important;
+        }
+
+        .btn-group .btn {
+            border-radius: 20px;
+            margin: 0 5px;
+        }
+    </style>
+</body>
+</html>

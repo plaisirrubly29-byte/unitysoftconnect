@@ -1,0 +1,13 @@
+# Prevent direct access to error files
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^.*$ /Projet_Transport_Interrubain/ [L,R=404]
+</IfModule>
+
+# Alternative: Return 404 for direct access
+<IfModule !mod_rewrite.c>
+    <Files "*.php">
+        Order Deny,Allow
+        Deny from all
+    </Files>
+</IfModule>

@@ -1,0 +1,97 @@
+/* Modern theme for HospiNet v2 */
+:root{
+  --primary:#066a6a;
+  --accent:#198754;
+  --muted:#6c757d;
+  --bg:#f7faf9;
+  --success:#28a745;
+  --info:#17a2b8;
+  --warning:#ffc107;
+  --danger:#dc3545;
+}
+body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:var(--bg); color:#222; padding-top:72px;}
+.navbar-brand img{border-radius:8px; background:#fff; padding:6px;}
+.hero{background:linear-gradient(180deg, rgba(6,106,106,0.06), rgba(255,255,255,0.02));}
+.modern-card{border-radius:14px; border:1px solid rgba(6,106,106,0.06); box-shadow:0 10px 30px rgba(6,106,106,0.04);}
+.cta{border-radius:10px;}
+.login-card{border-radius:12px; border:1px solid rgba(6,106,106,0.06);}
+.sidebar{padding-top:20px;}
+.modern-stat{border-radius:12px; background:linear-gradient(180deg,#fff,#f8fcfb);}
+footer small{opacity:0.9;}
+
+/* Dashboard Modern Styles */
+.card {
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.card-header {
+  background-color: #fff;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  font-weight: 600;
+}
+
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.avatar-xs {
+  width: 32px;
+  height: 32px;
+}
+
+.avatar-sm {
+  width: 40px;
+  height: 40px;
+}
+
+.avatar-md {
+  width: 48px;
+  height: 48px;
+}
+
+.avatar-lg {
+  width: 64px;
+  height: 64px;
+}
+
+.avatar-xl {
+  width: 80px;
+  height: 80px;
+}
+
+.progress {
+  border-radius: 10px;
+  height: 5px;
+}
+
+.badge {
+  font-weight: 500;
+}
+
+.list-group-item {
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+}
+
+.table th {
+  font-weight: 600;
+  color: #495057;
+}
+
+@media (max-width:991px){ .sidebar{display:none;} }

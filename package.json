@@ -1,0 +1,32 @@
+{
+  "name": "unitysoftconnect-website",
+  "version": "1.0.0",
+  "description": "Site web officiel d'UnitySoftConnect - Services technologiques et formation",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server",
+    "build": "echo 'Build process placeholder'",
+    "deploy": "echo 'Deployment process placeholder'"
+  },
+  "keywords": [
+    "unitysoftconnect",
+    "website",
+    "formation",
+    "tic",
+    "web-development",
+    "mobile-apps"
+  ],
+  "author": "UnitySoftConnect",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unitysoftconnect/website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/unitysoftconnect/website/issues"
+  },
+  "homepage": "https://www.unitysoftconnect.com"
+}

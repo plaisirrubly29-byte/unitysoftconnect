@@ -1,0 +1,119 @@
+/* Styles pour la navigation interne du blog */
+
+.blog-navigation {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.blog-navigation .btn {
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.blog-navigation .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.blog-navigation .btn-primary {
+    background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+    border: none;
+}
+
+.blog-navigation .btn-success {
+    background: linear-gradient(135deg, #198754, #157347);
+    border: none;
+}
+
+.blog-navigation .btn-info {
+    background: linear-gradient(135deg, #0dcaf0, #31d2f2);
+    border: none;
+}
+
+.blog-navigation .btn i {
+    font-size: 1.1rem;
+}
+
+/* Style pour la page article */
+.article-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+    margin: 2rem auto;
+    max-width: 800px;
+}
+
+.article-content h1 {
+    color: #212529;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.article-content small {
+    color: #6c757d;
+    font-style: italic;
+    display: block;
+    margin-bottom: 1.5rem;
+}
+
+.article-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 1.5rem 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.article-content div {
+    line-height: 1.8;
+    color: #495057;
+    font-size: 1.1rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .blog-navigation {
+        padding: 1rem;
+    }
+    
+    .blog-navigation .btn {
+        padding: 0.6rem 1.2rem;
+        font-size: 0.9rem;
+    }
+    
+    .article-content {
+        padding: 1.5rem;
+        margin: 1rem auto;
+    }
+    
+    .article-content h1 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .blog-navigation .btn {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 0.5rem;
+    }
+    
+    .article-content {
+        padding: 1rem;
+    }
+    
+    .article-content h1 {
+        font-size: 1.5rem;
+    }
+}

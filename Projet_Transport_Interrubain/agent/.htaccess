@@ -1,0 +1,57 @@
+# Configuration .htaccess pour TransInter Platform
+
+# Activer le moteur de réécriture
+RewriteEngine On
+
+# Définir le chemin de base
+RewriteBase /Projet_Transport_Interrubain/
+
+# Rediriger vers HTTPS si disponible
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Gérer les fichiers et répertoires existants
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Routes pour l'application
+RewriteRule ^home/?$ index.php [L]
+RewriteRule ^login/?$ index.php [L]
+RewriteRule ^register/?$ register.php [L]
+RewriteRule ^admin/?$ admin/index.php [L]
+RewriteRule ^agent/?$ agent/agent_dashboard.php [L]
+RewriteRule ^compagnie/?$ compagnie/dashboard.php [L]
+RewriteRule ^user/?$ user/dashboard.php [L]
+
+# Route par défaut
+RewriteRule ^.*$ index.php [L]
+
+# Sécurité
+Options -Indexes
+ServerSignature Off
+
+# Compression Gzip
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/plain
+    AddOutputFilterByType DEFLATE text/html
+    AddOutputFilterByType DEFLATE text/xml
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE application/xhtml+xml
+    AddOutputFilterByType DEFLATE application/rss+xml
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/x-javascript
+</IfModule>
+
+# En-têtes de cache
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType text/javascript "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/jpg "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+</IfModule>

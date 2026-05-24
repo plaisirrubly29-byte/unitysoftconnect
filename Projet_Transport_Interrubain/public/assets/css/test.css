@@ -1,0 +1,27 @@
+/* Test CSS for modal */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  padding: 20px;
+}
+
+.test-container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.test-button {
+  padding: 12px 24px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.test-button:hover {
+  background-color: #0056b3;
+}

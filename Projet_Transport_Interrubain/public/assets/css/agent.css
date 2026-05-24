@@ -1,0 +1,1029 @@
+/* Agent Interface Styles */
+:root {
+    --primary-color: #003366;
+    --secondary-color: #FF6B00;
+    --accent-color: #4CAF50;
+    --light-color: #f8f9fa;
+    --dark-color: #343a40;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #17a2b8;
+}
+
+/* Global box sizing fix for high DPI displays */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* High DPI Display Fixes */
+@media (-webkit-min-device-pixel-ratio: 1.5), (min-resolution: 144dpi) {
+  .agent-header {
+    padding: 15px 30px;
+  }
+  
+  .agent-header h1 {
+    font-size: 1.4rem;
+  }
+  
+  .agent-nav a {
+    padding: 10px 15px;
+    font-size: 0.95rem;
+  }
+  
+  .agent-container {
+    margin-top: 75px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .agent-sidebar {
+    padding: 20px;
+    margin-bottom: 25px;
+    width: 250px;
+    left: 20px;
+    right: auto;
+    top: 80px;
+    bottom: 20px;
+    box-sizing: border-box;
+  }
+  
+  .agent-sidebar h2 {
+    font-size: 1.25rem;
+  }
+  
+  .agent-sidebar a {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+  
+  .agent-main-content {
+    padding: 25px;
+    margin-left: 290px; /* Adjust for high DPI */
+    margin-right: 25px; /* Reduce right margin */
+    width: calc(100% - 290px);
+    box-sizing: border-box;
+  }
+  
+  .agent-card {
+    padding: 25px;
+    margin-bottom: 25px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .form-control {
+    padding: 12px;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .btn {
+    padding: 12px 20px;
+    font-size: 1rem;
+    box-sizing: border-box;
+  }
+  
+  /* Table spacing fixes */
+  .table-responsive {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    box-sizing: border-box;
+  }
+  
+  table {
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* Fix two-column layout */
+  .two-column-layout {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .form-column {
+    box-sizing: border-box;
+  }
+  
+  .list-column {
+    box-sizing: border-box;
+  }
+  
+  /* Fix tabs */
+  .agent-tabs {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .agent-tab-content {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .agent-sidebar {
+    width: 220px;
+    left: 15px;
+    top: 70px;
+  }
+  
+  .agent-main-content {
+    margin-left: 220px;
+    margin-right: 20px;
+    width: calc(100% - 220px);
+  }
+  
+  .agent-header {
+    padding: 10px 20px;
+  }
+  
+  .agent-header h1 {
+    font-size: 1.2rem;
+  }
+  
+  .agent-nav a {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+  
+  .agent-sidebar a {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .agent-card {
+    padding: 20px;
+  }
+  
+  .form-control {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+  
+  .btn {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+    min-width: 100px;
+  }
+  
+  /* Adjust column widths for higher DPI */
+  .form-column {
+    min-width: 180px;
+  }
+  
+  .list-column {
+    min-width: 250px;
+  }
+}
+
+/* Higher DPI fixes for 200% scaling */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .agent-header {
+        padding: 12px 25px;
+    }
+    
+    .agent-header h1 {
+        font-size: 1.3rem;
+    }
+    
+    .agent-nav a {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+    
+    .agent-container {
+        margin-top: 70px;
+    }
+    
+    .agent-sidebar {
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+    
+    .agent-sidebar h2 {
+        font-size: 1.2rem;
+    }
+    
+    .agent-sidebar a {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+    
+    .agent-main-content {
+        padding: 20px;
+        margin-left: 280px; /* Adjust for high DPI */
+        margin-right: 20px; /* Reduce right margin */
+    }
+    
+    .agent-card {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .form-control {
+        padding: 10px;
+        font-size: 0.95rem;
+    }
+    
+    .btn {
+        padding: 10px 16px;
+        font-size: 0.95rem;
+    }
+    
+    /* Table spacing fixes for higher DPI */
+    .table-responsive {
+        margin: 0;
+        padding: 0;
+        overflow-x: auto;
+    }
+    
+    table {
+        margin: 0;
+        width: 100%;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); /* Reduce shadow */
+    }
+    
+    table th,
+    table td {
+        padding: 10px 12px; /* Adjust padding for higher DPI */
+    }
+    
+    /* Fix spacing between menu and table for higher DPI */
+    .list-column {
+        margin-top: 0;
+        padding-top: 0;
+    }
+    
+    /* Reduce spacing between elements for higher DPI */
+    .search-form {
+        margin-bottom: 0.75rem; /* Reduce from default */
+    }
+    
+    .agent-card-header {
+        margin-bottom: 0.75rem; /* Reduce from default */
+    }
+    
+    .two-column-layout {
+        margin-top: 0.75rem; /* Reduce from default */
+    }
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* Header Styles */
+.agent-header {
+    background: linear-gradient(135deg, var(--primary-color), #002244);
+    color: white;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.agent-header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.agent-nav {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.agent-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.agent-nav a:hover,
+.agent-nav a.active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Main Layout */
+.agent-container {
+    display: flex;
+    min-height: calc(100vh - 80px);
+    margin-top: 80px;
+}
+
+/* Sidebar */
+.agent-sidebar {
+    width: 250px;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 1px;
+    margin-bottom: 1px;
+}
+
+.agent-sidebar h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+    margin-top: 0;
+    font-size: 1.3rem;
+}
+
+.agent-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.agent-sidebar li {
+    margin-bottom: 3px;
+}
+
+.agent-sidebar a {
+    color: var(--primary-color);
+    text-decoration: none;
+    display: block;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.agent-sidebar a:hover {
+    background-color: #f0f0f0;
+}
+
+.agent-sidebar a.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Main Content */
+.agent-main-content {
+    flex: 1;
+    padding: 20px;
+    width: 100%;
+}
+
+.agent-card {
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.agent-card-header {
+    border-bottom: 2px solid var(--light-color);
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+
+.agent-card-header h2 {
+    margin: 0;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Forms */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 51, 102, 0.2);
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #002244;
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #e05a00;
+}
+
+.btn-success {
+    background-color: var(--success-color);
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+.btn-danger {
+    background-color: var(--danger-color);
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+.btn-warning {
+    background-color: var(--warning-color);
+    color: #212529;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+}
+
+/* Alerts */
+.alert {
+    padding: 1rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alert-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}
+
+/* Sidebar Footer */
+.agent-sidebar-footer {
+    margin-top: auto;
+    padding: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.agent-welcome-message {
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+/* Search Form Elements */
+.search-form {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.search-field {
+    flex: 1;
+    min-width: 200px;
+}
+
+.search-buttons {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+/* Small Buttons */
+.btn-sm {
+    padding: 5px 10px;
+    font-size: 0.9rem;
+}
+
+/* Bus Selection */
+.bus-selection-container {
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.bus-selection-item {
+    margin-bottom: 5px;
+}
+
+/* Assigned Buses */
+.assigned-buses-container {
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+}
+
+/* No Data */
+.no-data {
+    text-align: center;
+}
+
+/* Hidden Elements */
+.hidden {
+    display: none;
+}
+
+/* Tables */
+.table-responsive {
+    overflow-x: auto; /* Changed to auto to allow horizontal scrolling when needed */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+table th,
+table td {
+    padding: 0.75rem; /* Reduced padding for more compact layout */
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+table th {
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: 600;
+}
+
+table tr:hover {
+    background-color: #f8f9fa;
+}
+
+.status-active {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.875rem;
+}
+
+.status-inactive {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.875rem;
+}
+
+.status-pending {
+    background-color: #fff3cd;
+    color: #856404;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.875rem;
+}
+
+/* Tabs */
+.agent-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 15px; /* Reduced margin for more compact layout */
+    border-bottom: 1px solid #ddd;
+    gap: 3px; /* Reduced gap for more compact layout */
+}
+
+.agent-tab {
+    padding: 8px 12px; /* Reduced padding for more compact layout */
+    background: #e9ecef;
+    border: 1px solid #ddd;
+    border-bottom: none;
+    border-radius: 5px 5px 0 0;
+    text-decoration: none;
+    color: #495057;
+    font-size: 0.85rem; /* Reduced font size for more compact layout */
+    flex: 1 0 auto;
+    text-align: left;
+    min-width: 80px; /* Reduced min-width for more compact layout */
+}
+
+.agent-tab.active {
+    background: white;
+    border-bottom: 1px solid white;
+    margin-bottom: -1px;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.agent-tab-content {
+    background: white;
+    padding: 12px; /* Reduced padding for more compact layout */
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Two-column layout for forms and lists */
+.two-column-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Reduced gap for more compact layout */
+}
+
+.form-column {
+    flex: 1;
+    min-width: 0; /* Changed from 300px to 0 to allow proper shrinking */
+}
+
+.list-column {
+    flex: 2;
+    min-width: 0; /* Changed from 300px to 0 to allow proper shrinking */
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+    .agent-container {
+        margin-top: 0;
+    }
+    
+    .agent-sidebar {
+        width: 220px; /* Reduced width for more content space */
+        position: fixed;
+        top: 70px; /* Reduced top position for more compact layout */
+        left: 15px; /* Reduced left position */
+        bottom: 15px; /* Reduced bottom position */
+        overflow-y: auto;
+        margin-bottom: 0;
+    }
+    
+    .agent-main-content {
+        margin-left: 240px; /* Adjusted for reduced sidebar width */
+        margin-right: 15px; /* Reduced right margin */
+        padding: 15px 0; /* Reduced padding */
+    }
+    
+    .two-column-layout {
+        flex-wrap: nowrap;
+    }
+    
+    .form-column,
+    .list-column {
+        min-width: auto;
+    }
+}
+
+@media (min-width: 992px) {
+    .agent-sidebar {
+        width: 240px; /* Reduced width for more content space */
+    }
+    
+    .agent-main-content {
+        margin-left: 260px; /* Adjusted for reduced sidebar width */
+    }
+}
+
+@media (min-width: 1200px) {
+    .agent-sidebar {
+        width: 260px; /* Reduced width for more content space */
+    }
+    
+    .agent-main-content {
+        margin-left: 280px; /* Adjusted for reduced sidebar width */
+        margin-right: 20px; /* Reduced right margin */
+    }
+}
+
+@media (max-width: 767.98px) {
+    .agent-header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: left;
+        padding: 1rem;
+    }
+    
+    .agent-nav {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+    
+    .agent-container {
+        flex-direction: column;
+        min-height: auto;
+    }
+    
+    .agent-sidebar {
+        order: 2;
+        margin-top: 20px;
+    }
+    
+    .agent-main-content {
+        order: 1;
+        padding: 15px;
+    }
+    
+    .two-column-layout {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    table {
+        font-size: 0.875rem;
+    }
+    
+    table th,
+    table td {
+        padding: 0.75rem 0.5rem;
+    }
+    
+    .agent-tabs {
+        flex-direction: column;
+    }
+    
+    .agent-tab {
+        border-radius: 4px;
+        border: 1px solid #ddd;
+        margin-bottom: 5px;
+    }
+    
+    .agent-tab.active {
+        border-bottom: 1px solid #ddd;
+        margin-bottom: 5px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .agent-header h1 {
+        font-size: 1.25rem;
+    }
+    
+    .agent-nav a {
+        padding: 0.5rem;
+        font-size: 0.875rem;
+    }
+    
+    .agent-card {
+        padding: 1rem;
+    }
+    
+    .btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.875rem;
+    }
+    
+    table {
+        font-size: 0.75rem;
+    }
+    
+    table th,
+    table td {
+        padding: 0.5rem 0.25rem;
+    }
+}
+
+/* High DPI Display Fixes */
+@media (-webkit-min-device-pixel-ratio: 1.5), (min-resolution: 144dpi) {
+    .agent-header {
+        padding: 15px 30px;
+    }
+    
+    .agent-header h1 {
+        font-size: 1.4rem;
+    }
+    
+    .agent-nav a {
+        padding: 10px 15px;
+        font-size: 0.95rem;
+    }
+    
+    .agent-container {
+        margin-top: 75px;
+    }
+    
+    .agent-sidebar {
+        padding: 20px;
+        margin-bottom: 25px;
+    }
+    
+    .agent-sidebar h2 {
+        font-size: 1.25rem;
+    }
+    
+    .agent-sidebar a {
+        padding: 12px;
+        font-size: 0.95rem;
+    }
+    
+    .agent-main-content {
+        padding: 25px;
+        margin-left: 290px; /* Adjust for high DPI */
+        margin-right: 25px; /* Reduce right margin */
+    }
+    
+    .agent-card {
+        padding: 25px;
+        margin-bottom: 25px;
+    }
+    
+    .form-control {
+        padding: 12px;
+        font-size: 1rem;
+    }
+    
+    .btn {
+        padding: 12px 20px;
+        font-size: 1rem;
+    }
+    
+    /* Table spacing fixes */
+    .table-responsive {
+        margin: 0;
+        padding: 0;
+    }
+    
+    table {
+        margin: 0;
+        width: 100%;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Reduce shadow */
+    }
+    
+    table th,
+    table td {
+        padding: 12px 15px; /* Increase padding for better readability */
+    }
+    
+    /* Fix spacing between menu and table */
+    .list-column {
+        margin-top: 0;
+        padding-top: 0;
+    }
+    
+    /* Reduce spacing between elements */
+    .search-form {
+        margin-bottom: 1rem; /* Reduce from default */
+    }
+    
+    .agent-card-header {
+        margin-bottom: 1rem; /* Reduce from default */
+    }
+    
+    .two-column-layout {
+        margin-top: 1rem; /* Reduce from default */
+    }
+}
+
+/* Higher DPI fixes for 200% scaling */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .agent-header {
+        padding: 12px 25px;
+    }
+    
+    .agent-header h1 {
+        font-size: 1.3rem;
+    }
+    
+    .agent-nav a {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+    
+    .agent-container {
+        margin-top: 70px;
+    }
+    
+    .agent-sidebar {
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+    
+    .agent-sidebar h2 {
+        font-size: 1.2rem;
+    }
+    
+    .agent-sidebar a {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+    
+    .agent-main-content {
+        padding: 20px;
+        margin-left: 280px; /* Adjust for high DPI */
+        margin-right: 20px; /* Reduce right margin */
+    }
+    
+    .agent-card {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .form-control {
+        padding: 10px;
+        font-size: 0.95rem;
+    }
+    
+    .btn {
+        padding: 10px 16px;
+        font-size: 0.95rem;
+    }
+    
+    /* Table spacing fixes for higher DPI */
+    .table-responsive {
+        margin: 0;
+        padding: 0;
+    }
+    
+    table {
+        margin: 0;
+        width: 100%;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05); /* Reduce shadow */
+    }
+    
+    table th,
+    table td {
+        padding: 10px 12px; /* Adjust padding for higher DPI */
+    }
+    
+    /* Fix spacing between menu and table for higher DPI */
+    .list-column {
+        margin-top: 0;
+        padding-top: 0;
+    }
+    
+    /* Reduce spacing between elements for higher DPI */
+    .search-form {
+        margin-bottom: 0.75rem; /* Reduce from default */
+    }
+    
+    .agent-card-header {
+        margin-bottom: 0.75rem; /* Reduce from default */
+    }
+    
+    .two-column-layout {
+        margin-top: 0.75rem; /* Reduce from default */
+    }
+}

@@ -1,0 +1,74 @@
+/* Overflow Fix for TransInter - Resolves layout issues at 100% zoom */
+/* This file should be included after all other CSS files */
+
+/* Global overflow fixes */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Ensure proper word wrapping */
+th, td, p, div, span {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+/* Conteneur principal */
+.main-content {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Solution 2 : Réduire la marge entre le sidebar et le contenu */
+.content-wrapper, .content, .page-content, .container-fluid {
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
+
+/* Prevent images from causing overflow */
+img {
+    max-width: 100%;
+    height: auto;
+    box-sizing: border-box;
+}

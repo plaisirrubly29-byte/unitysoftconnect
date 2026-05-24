@@ -1,0 +1,114 @@
+/* Enhanced Table Scrolling CSS - Full Window Height */
+/* Apply to any .table-responsive container for better scrolling experience */
+
+.table-responsive.enhanced-scroll {
+    overflow-y: auto !important;
+    overflow-x: auto;
+    max-height: calc(100vh - 300px); /* Adjust based on header/filter height */
+    height: calc(100vh - 300px);
+    margin-bottom: 20px;
+    position: relative;
+}
+
+/* Custom scrollbar styling for WebKit browsers */
+.table-responsive.enhanced-scroll::-webkit-scrollbar {
+    width: 14px;
+    height: 14px;
+}
+
+.table-responsive.enhanced-scroll::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 8px;
+    box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+}
+
+.table-responsive.enhanced-scroll::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #c1c1c1 0%, #a8a8a8 100%);
+    border-radius: 8px;
+    border: 3px solid #f1f1f1;
+    transition: background 0.3s ease;
+}
+
+.table-responsive.enhanced-scroll::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #a8a8a8 0%, #8a8a8a 100%);
+    cursor: pointer;
+}
+
+/* Firefox scrollbar styling */
+.table-responsive.enhanced-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #c1c1c1 #f1f1f1;
+}
+
+/* Ensure table takes full available width */
+.table-responsive.enhanced-scroll table {
+    width: 100%;
+    min-width: 100%;
+    table-layout: auto;
+}
+
+/* Sticky table header to prevent scrolling with content */
+.table-responsive.enhanced-scroll thead th {
+    position: sticky;
+    top: 0;
+    background-color: #f8f9fa;
+    background-image: linear-gradient(to bottom, #ffffff, #f8f9fa);
+    z-index: 10;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border-bottom: 2px solid #dee2e6;
+}
+
+/* Smooth scrolling behavior */
+.table-responsive.enhanced-scroll {
+    scroll-behavior: smooth;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .table-responsive.enhanced-scroll {
+        max-height: calc(100vh - 250px);
+        height: calc(100vh - 250px);
+    }
+}
+
+@media (max-width: 992px) {
+    .table-responsive.enhanced-scroll {
+        max-height: calc(100vh - 200px);
+        height: calc(100vh - 200px);
+    }
+}
+
+@media (max-width: 768px) {
+    .table-responsive.enhanced-scroll {
+        max-height: calc(100vh - 180px);
+        height: calc(100vh - 180px);
+    }
+    
+    .table-responsive.enhanced-scroll::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .table-responsive.enhanced-scroll::-webkit-scrollbar-thumb {
+        background: #666666;
+        border: 2px solid #ffffff;
+    }
+    
+    .table-responsive.enhanced-scroll::-webkit-scrollbar-track {
+        background: #e0e0e0;
+        border: 1px solid #cccccc;
+    }
+}
+
+/* Animation for better UX */
+.table-responsive.enhanced-scroll {
+    transition: height 0.3s ease, max-height 0.3s ease;
+}
+
+/* Hover effects for better interaction feedback */
+.table-responsive.enhanced-scroll:hover::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #a8a8a8 0%, #8a8a8a 100%);
+}

@@ -1,0 +1,14 @@
+CREATE DATABASE IF NOT EXISTS unitysoftconnect CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE unitysoftconnect;
+
+CREATE TABLE IF NOT EXISTS users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    first_name VARCHAR(50) NOT NULL,
+    last_name VARCHAR(50) NOT NULL,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    password VARCHAR(255),
+    oauth_provider VARCHAR(20) DEFAULT NULL,
+    oauth_uid VARCHAR(255) DEFAULT NULL,
+    avatar VARCHAR(255) DEFAULT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

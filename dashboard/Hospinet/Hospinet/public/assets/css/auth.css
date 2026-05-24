@@ -1,0 +1,431 @@
+/* ============================================
+   HospiNet Authentication Styles
+   ============================================ */
+
+:root {
+    --primary: #066a6a;
+    --primary-light: #0ac2a6;
+    --primary-dark: #044444;
+    --secondary: #6c757d;
+    --success: #28a745;
+    --danger: #dc3545;
+    --warning: #ffc107;
+    --info: #17a2b8;
+    --light: #f8f9fa;
+    --dark: #343a40;
+    --white: #ffffff;
+    --gray-100: #f8f9fa;
+    --gray-200: #e9ecef;
+    --gray-300: #dee2e6;
+    --gray-400: #ced4da;
+    --gray-500: #adb5bd;
+    --gray-600: #6c757d;
+    --gray-700: #495057;
+    --gray-800: #343a40;
+    --gray-900: #212529;
+    
+    /* Shadows */
+    --shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    --shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    --shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+    --shadow-xl: 0 2rem 4rem rgba(0, 0, 0, 0.15);
+}
+
+/* ============================================
+   Form Elements Enhancement
+   ============================================ */
+
+.form-control {
+    border: 1.5px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 15px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-family: inherit;
+    letter-spacing: 0.3px;
+}
+
+.form-control:hover {
+    border-color: #c0c0c0;
+    box-shadow: 0 2px 8px rgba(6, 106, 106, 0.08);
+}
+
+.form-control:focus {
+    border-color: var(--primary-light);
+    box-shadow: 0 0 0 0.2rem rgba(10, 194, 166, 0.15);
+}
+
+.form-control::placeholder {
+    color: #aaa;
+    font-weight: 400;
+}
+
+/* ============================================
+   Input Groups
+   ============================================ */
+
+.input-group .form-control:focus {
+    border-color: var(--primary-light);
+    z-index: 5;
+}
+
+.input-group .input-group-text {
+    background: transparent;
+    border: 1.5px solid #e0e0e0;
+    color: #666;
+}
+
+.input-group .form-control:focus ~ .input-group-text {
+    border-color: var(--primary-light);
+    color: var(--primary);
+}
+
+/* ============================================
+   Buttons
+   ============================================ */
+
+.btn-login {
+    background: linear-gradient(135deg, #066a6a 0%, #0ac2a6 100%);
+    border: none;
+    padding: 12px 24px;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    width: 100%;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 14px;
+    color: white !important;
+    text-decoration: none;
+}
+
+.btn-login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(6, 106, 106, 0.3);
+    background: linear-gradient(135deg, #044444 0%, #099682 100%);
+}
+
+.btn-login:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 12px rgba(6, 106, 106, 0.2);
+}
+
+.btn-login:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn-login:focus {
+    outline: 2px solid var(--primary-light);
+    outline-offset: 2px;
+}
+
+/* ============================================
+   Alerts & Messages
+   ============================================ */
+
+.alert {
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 20px;
+    animation: slideDown 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.alert-danger {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    color: #721c24;
+    border-left: 4px solid #dc3545;
+}
+
+.alert-success {
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    color: #155724;
+    border-left: 4px solid #28a745;
+}
+
+.alert-warning {
+    background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+    color: #856404;
+    border-left: 4px solid #ffc107;
+}
+
+/* ============================================
+   Checkboxes & Radio Buttons
+   ============================================ */
+
+.form-check {
+    padding-left: 0;
+    margin-bottom: 15px;
+}
+
+.form-check-input {
+    margin-right: 10px;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.form-check-input:hover {
+    border-color: var(--primary-light);
+    box-shadow: 0 0 8px rgba(10, 194, 166, 0.2);
+}
+
+.form-check-input:checked {
+    background: linear-gradient(135deg, #066a6a 0%, #0ac2a6 100%);
+    border-color: var(--primary-light);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.form-check-input:focus {
+    outline: 2px solid var(--primary-light);
+    outline-offset: 2px;
+}
+
+.form-check-label {
+    cursor: pointer;
+    font-size: 14px;
+    color: #555;
+    user-select: none;
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+/* ============================================
+   Links & Typography
+   ============================================ */
+
+.btn-link-auth {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.btn-link-auth:hover {
+    color: var(--primary-light);
+}
+
+.btn-link-auth::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary-light);
+    transition: width 0.3s ease;
+}
+
+.btn-link-auth:hover::after {
+    width: 100%;
+}
+
+/* ============================================
+   Error & Success Messages
+   ============================================ */
+
+.error-message {
+    color: var(--danger);
+    font-size: 13px;
+    margin-top: 5px;
+    animation: slideDown 0.3s ease-out;
+}
+
+.success-message {
+    color: var(--success);
+    font-size: 13px;
+    margin-top: 5px;
+    animation: slideDown 0.3s ease-out;
+}
+
+/* ============================================
+   Loading States
+   ============================================ */
+
+.btn-loading {
+    position: relative;
+    color: transparent;
+}
+
+.btn-loading::after {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    top: 50%;
+    left: 50%;
+    margin-left: -8px;
+    margin-top: -8px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: white;
+    animation: spinner 0.8s linear infinite;
+}
+
+@keyframes spinner {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ============================================
+   Animations
+   ============================================ */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* ============================================
+   Dividers
+   ============================================ */
+
+.divider {
+    text-align: center;
+    margin: 25px 0;
+    position: relative;
+    color: #999;
+}
+
+.divider::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #ddd, transparent);
+}
+
+.divider span {
+    position: relative;
+    background: white;
+    padding: 0 10px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* ============================================
+   Footer Links
+   ============================================ */
+
+.footer-links {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.footer-links p {
+    font-size: 14px;
+    color: #666;
+    margin: 8px 0;
+}
+
+.footer-links a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+
+@media (max-width: 576px) {
+    .auth-body {
+        padding: 30px 20px;
+    }
+
+    .auth-header {
+        padding: 30px 20px;
+    }
+
+    .auth-header h1 {
+        font-size: 24px;
+    }
+
+    .form-control {
+        font-size: 16px; /* Prevent zoom on iOS */
+    }
+}
+
+/* ============================================
+   Accessibility
+   ============================================ */
+
+.form-control:focus-visible,
+.btn-login:focus-visible,
+.form-check-input:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--primary-light);
+    outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: more) {
+    .form-control {
+        border-width: 2px;
+    }
+
+    .btn-login {
+        border: 2px solid transparent;
+    }
+}
+
+/* Dark mode support (optional) */
+@media (prefers-color-scheme: dark) {
+    .form-control {
+        background-color: #2a2a2a;
+        color: #fff;
+        border-color: #444;
+    }
+
+    .form-control:focus {
+        background-color: #333;
+        border-color: var(--primary-light);
+    }
+
+    .alert {
+        color: #000;
+    }
+}

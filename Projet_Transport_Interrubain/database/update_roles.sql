@@ -1,0 +1,1 @@
+ALTER TABLE utilisateur MODIFY COLUMN `rôle` ENUM('passager','agent','admin','chauffeur','secretaire') NOT NULL;

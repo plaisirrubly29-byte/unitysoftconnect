@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SonicLab - Création Digitale | Image & Son</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/SONIC-2.png" alt="SonicLab Logo">
+            </a>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;">
+        <div class="hero-content">
+            <h1 class="wow fadeInUp">CRÉATION DIGITALE AUDIOVISUELLE</h1>
+            <p class="wow fadeInUp" data-wow-delay="0.3s">Conception graphique, production vidéo & enregistrement sonore de haute qualité</p>
+            <div class="hero-buttons wow fadeInUp" data-wow-delay="0.6s">
+                <a href="#services" class="btn btn-primary me-3">Découvrir nos services</a>
+                <a href="#contact" class="btn btn-outline-light">Nous contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <h2 class="section-title wow fadeInUp">NOS EXPERTISES</h2>
+            <div class="services-grid">
+                <div class="service-card wow fadeInUp">
+                    <div class="service-icon">
+                        <i class="fas fa-camera-retro"></i>
+                    </div>
+                    <h3>Graphique Design</h3>
+                    <p>Creation de Marque, Consulation de marque, Realisation des conceptions graphiques...</p>
+                </div>
+                
+                <div class="service-card wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Photographie &  Vidéographie</h3>
+                    <p>Shooting (Photos/Videos), Clip musical, publicité, film corporate et documentaire</p>
+                </div>
+                
+                <div class="service-card wow fadeInUp" data-wow-delay="0.4s">
+                    <div class="service-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3>Enregistrement Audio</h3>
+                    <p>Studio professionnel pour musique, voix-off et podcasts</p>
+                </div>
+            </div>
+
+            
+        </div>
+    </section>
+
+    <!-- Portfolio Preview -->
+    <section class="portfolio-preview section-padding">
+        <div class="container">
+            <h2 class="section-title wow fadeInUp">NOS RÉALISATIONS</h2>
+            <div class="portfolio-grid">
+                <!-- Les éléments du portfolio seront chargés dynamiquement en JS -->
+            </div>
+            <a href="portfolio.html" class="btn btn-outline wow fadeInUp">Voir tout le portfolio</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="images/SONIC-2.png" alt="SonicLab Logo" class="footer-logo">
+                    <p>Votre partenaire en création digitale audiovisuelle.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 10, Imp Doyen, Rue Bercy, Ave Mais Gate 5</p>
+                    <p><i class="fas fa-phone"></i> +509 47 20 5077 | 38 96 1052 | 38 86 1915</p>
+                    <p><i class="fas fa-envelope"></i> contactsoniclab@gmail.com</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Réseaux sociaux</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 SonicLab. Tous droits réservés. Create by codeNova</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+</body>
+</html>

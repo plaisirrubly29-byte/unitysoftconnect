@@ -1,0 +1,179 @@
+[2025-11-17 19:56:00] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+=== 2025-11-17 20:14:15 ===
+Method: POST
+URI: /dashboard/Hospinet/intercept-login.php
+PATH_INFO: N/A
+SESSION ID: 91vnjsljq3mtibp2rp3agcr73m
+SESSION DATA:
+[]
+POST DATA:
+{
+    "csrf_token": "5b461ef3f7af1caf292971c2f7e73793e59c001d8563e434591eb401a3791a40",
+    "username": "admin",
+    "password": "Admin@123456"
+}
+COOKIE DATA:
+[]
+
+[2025-11-19 17:48:09] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-19 17:48:27] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-20 05:10:34] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-20 05:10:42] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-20 05:12:53] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-20 05:18:24] IP: ::1 | User: plaisirrubly2001@gmail.com | Status: FAILED | Reason: User not found
+[2025-11-20 05:21:39] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-20 05:45:11] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-20 05:46:49] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-20 05:48:17] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-20 05:52:10] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-20 05:56:10] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-20 05:59:43] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-20 06:00:02] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-20 07:18:04] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-20 07:23:38] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-20 07:25:49] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-20 07:26:05] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-20 07:29:11] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-20 07:29:14] IP: ::1 | User: plaisirrubly2001@gmail.com | Status: FAILED | Reason: User not found
+[2025-11-20 07:33:39] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-22 16:00:49] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-22 16:01:06] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-22 16:38:51] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-22 16:39:04] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-23 19:51:05] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-24 00:41:40] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-24 04:22:19] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-24 05:14:54] IP: ::1 | User: plaisirrubly2001@gmail.com | Status: FAILED | Reason: User not found
+[2025-11-24 05:51:23] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-24 06:03:19] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-24 06:03:43] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-24 06:16:35] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-24 06:16:47] IP: ::1 | User: drop table | Status: FAILED | Reason: User not found
+[2025-11-24 06:22:47] IP: ::1 | User: rplai001 | Status: SUCCESS | Reason: Successful login
+[2025-11-24 06:39:50] IP: ::1 | User: rplai001 | Status: SUCCESS | Reason: Successful login
+[2025-11-24 06:40:42] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-24 06:40:46] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-24 06:41:05] IP: 127.0.0.1 | User: rplai001 | Status: SUCCESS | Reason: Successful login
+[2025-11-24 06:50:42] IP: ::1 | User: rplai001 | Status: SUCCESS | Reason: Successful login
+[2025-11-24 06:50:51] IP: ::1 | User: rplai001 | Status: SUCCESS | Reason: Successful login
+[2025-11-24 06:51:06] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-24 06:52:12] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-24 06:52:21] IP: ::1 | User: admin | Status: FAILED | Reason: Wrong password
+[2025-11-24 07:02:06] IP: ::1 | User: rplai001 | Status: SUCCESS | Reason: Successful login
+[2025-11-24 07:02:11] IP: ::1 | User: plaisirrubly2001@gmail.com | Status: SUCCESS | Reason: Successful login
+[2025-11-24 07:02:14] IP: ::1 | User: plaisirrubly2001@gmail.com | Status: SUCCESS | Reason: Successful login
+[2025-11-24 07:02:31] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-24 07:02:37] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-24 07:03:09] IP: ::1 | User: rplai001 | Status: SUCCESS | Reason: Successful login
+[2025-11-24 07:04:33] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-24 07:07:31] IP: ::1 | User: rplai001 | Status: SUCCESS | Reason: Successful login
+[2025-11-24 07:15:27] IP: ::1 | User: rplai001 | Status: SUCCESS | Reason: Successful login
+[2025-11-25 02:05:42] IP: ::1 | User: rplai001 | Status: SUCCESS | Reason: Logout
+[2025-11-25 02:05:51] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Successful login
+[2025-11-25 02:35:31] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Logout
+[2025-11-25 02:35:40] IP: ::1 | User: pskaila | Status: FAILED | Reason: User not found
+[2025-11-26 01:09:59] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Successful login
+[2025-11-29 11:32:51] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Successful login
+[2025-11-29 11:33:44] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Logout
+[2025-11-29 11:34:02] IP: ::1 | User: juniecelime | Status: SUCCESS | Reason: Successful login
+[2025-11-29 17:23:40] IP: ::1 | User: juniecelime | Status: SUCCESS | Reason: Logout
+[2025-11-29 17:23:45] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Successful login
+[2025-11-29 19:46:15] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Logout
+[2025-11-29 19:46:49] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Successful login
+[2025-11-29 19:46:52] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Logout
+[2025-11-29 19:47:02] IP: ::1 | User: juniecelime | Status: FAILED | Reason: Wrong password
+[2025-11-29 22:40:32] IP: ::1 | User: juniecelime | Status: SUCCESS | Reason: Successful login
+[2025-11-30 16:24:52] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-30 16:26:51] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-30 16:27:11] IP: ::1 | User: juniecelime | Status: SUCCESS | Reason: Successful login
+[2025-11-30 16:28:17] IP: ::1 | User: juniecelime | Status: FAILED | Reason: Wrong password
+[2025-11-30 16:37:27] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-30 16:37:33] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-30 16:37:54] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-30 16:38:06] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-30 16:38:16] IP: ::1 | User: juniecelime | Status: SUCCESS | Reason: Successful login
+[2025-11-30 16:52:15] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Successful login
+[2025-11-30 18:48:02] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Successful login
+[2025-11-30 18:48:05] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Successful login
+[2025-11-30 18:48:19] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-11-30 18:49:48] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-11-30 20:03:15] IP: ::1 | User: ignacewilkerce@gmail.com | Status: SUCCESS | Reason: Patient registration successful
+[2025-11-30 20:04:15] IP: ::1 | User: ignacewilkerce@gmail.com | Status: SUCCESS | Reason: Successful login
+[2025-11-30 20:13:07] IP: ::1 | User: ignacewilkerce | Status: SUCCESS | Reason: Logout
+[2025-11-30 20:17:30] IP: ::1 | User: ignacewilkerce@gmail.com | Status: SUCCESS | Reason: Successful login
+[2025-11-30 20:17:36] IP: ::1 | User: ignacewilkerce | Status: SUCCESS | Reason: Logout
+[2025-11-30 20:17:44] IP: ::1 | User: ignacewilkerce@gmail.com | Status: SUCCESS | Reason: Successful login
+[2025-11-30 20:17:45] IP: ::1 | User: ignacewilkerce@gmail.com | Status: SUCCESS | Reason: Successful login
+[2025-11-30 20:19:12] IP: ::1 | User: ignacewilkerce | Status: SUCCESS | Reason: Logout
+[2025-11-30 20:20:55] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-01 15:40:36] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-01 15:41:25] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-12-01 15:41:40] IP: ::1 | User: juniecelime | Status: SUCCESS | Reason: Successful login
+[2025-12-01 16:50:40] IP: ::1 | User: juniecelime | Status: SUCCESS | Reason: Logout
+[2025-12-01 16:50:59] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-01 16:51:45] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-12-01 16:51:57] IP: ::1 | User: juniecelime | Status: SUCCESS | Reason: Successful login
+[2025-12-01 16:53:54] IP: ::1 | User: juniecelime | Status: SUCCESS | Reason: Logout
+[2025-12-01 16:54:14] IP: ::1 | User: juniecelime | Status: SUCCESS | Reason: Successful login
+[2025-12-01 19:09:08] IP: ::1 | User: juniecelime | Status: SUCCESS | Reason: Logout
+[2025-12-01 19:09:23] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-01 19:11:34] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-12-01 19:14:11] IP: ::1 | User: ignacewilkerce@gmail.com | Status: SUCCESS | Reason: Successful login
+[2025-12-01 19:14:54] IP: ::1 | User: ignacewilkerce | Status: SUCCESS | Reason: Logout
+[2025-12-01 19:37:20] IP: ::1 | User: ignacewilkerce@gmail.com | Status: SUCCESS | Reason: Successful login
+[2025-12-01 19:37:41] IP: ::1 | User: ignacewilkerce | Status: SUCCESS | Reason: Logout
+[2025-12-01 19:39:14] IP: ::1 | User: ignacewilkerce@gmail.com | Status: FAILED | Reason: Role mismatch
+[2025-12-01 19:39:20] IP: ::1 | User: ignacewilkerce@gmail.com | Status: SUCCESS | Reason: Successful login
+[2025-12-01 20:28:00] IP: ::1 | User: ignacewilkerce | Status: SUCCESS | Reason: Logout
+[2025-12-01 20:28:39] IP: ::1 | User: admin | Status: FAILED | Reason: Role mismatch
+[2025-12-01 20:28:55] IP: ::1 | User: admin | Status: FAILED | Reason: Role mismatch
+[2025-12-01 20:29:54] IP: ::1 | User: admin | Status: FAILED | Reason: Role mismatch
+[2025-12-01 20:30:03] IP: ::1 | User: admin | Status: FAILED | Reason: Role mismatch
+[2025-12-01 20:30:17] IP: ::1 | User: admin | Status: FAILED | Reason: Role mismatch
+[2025-12-01 20:32:42] IP: ::1 | User: admin | Status: FAILED | Reason: Rate limit exceeded
+[2025-12-01 20:34:16] IP: ::1 | User: admin | Status: FAILED | Reason: Role mismatch
+[2025-12-01 20:34:23] IP: ::1 | User: delne01 | Status: FAILED | Reason: Role mismatch
+[2025-12-01 20:34:36] IP: ::1 | User: delne01 | Status: FAILED | Reason: Role mismatch
+[2025-12-01 20:34:40] IP: ::1 | User: delne01 | Status: FAILED | Reason: Role mismatch
+[2025-12-01 20:37:01] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Successful login
+[2025-12-01 20:43:28] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Logout
+[2025-12-01 20:43:31] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Successful login
+[2025-12-01 21:49:27] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Logout
+[2025-12-01 21:49:38] IP: ::1 | User: rplai001 | Status: FAILED | Reason: Wrong password
+[2025-12-01 21:49:54] IP: ::1 | User: rplai001 | Status: SUCCESS | Reason: Successful login
+[2025-12-10 20:30:45] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Successful login
+[2025-12-15 15:11:18] IP: ::1 | User: Delne | Status: FAILED | Reason: User not found
+[2025-12-15 15:11:39] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-16 02:31:02] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-12-16 02:31:58] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Successful login
+[2025-12-16 02:33:25] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Logout
+[2025-12-16 02:35:56] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Successful login
+[2025-12-16 02:38:44] IP: ::1 | User: delne01 | Status: SUCCESS | Reason: Logout
+[2025-12-16 21:14:01] IP: ::1 | User: Delne | Status: FAILED | Reason: User not found
+[2025-12-16 21:14:53] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-16 21:16:43] IP: ::1 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-16 21:16:53] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-12-16 20:52:56] IP: 200.113.193.65 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-16 20:59:32] IP: 200.113.193.65 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-16 21:09:44] IP: 200.113.193.65 | User: admin | Status: FAILED | Reason: Wrong password
+[2025-12-16 21:10:00] IP: 200.113.193.65 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-16 23:23:07] IP: 190.115.181.91 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-17 14:07:10] IP: 200.113.193.65 | User: juniecelime | Status: SUCCESS | Reason: Successful login
+[2025-12-17 14:45:43] IP: 200.113.193.65 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-17 14:54:56] IP: 200.113.193.65 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-12-17 18:23:54] IP: 200.113.193.65 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-17 19:06:24] IP: 200.113.193.65 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-17 19:06:31] IP: 200.113.193.65 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-12-19 22:49:00] IP: 200.113.215.164 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-19 22:51:37] IP: 200.113.215.164 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-12-20 02:12:18] IP: 200.113.215.139 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-20 02:35:13] IP: 66.9.168.102 | User: widsondelne7376@gmail.com | Status: FAILED | Reason: User not found
+[2025-12-21 19:59:35] IP: 190.115.155.131 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-21 20:03:01] IP: 190.115.155.131 | User: admin | Status: SUCCESS | Reason: Logout
+[2025-12-21 20:08:34] IP: 190.115.155.131 | User: albertjean@gmail.com | Status: FAILED | Reason: Wrong password
+[2025-12-21 20:08:41] IP: 190.115.155.131 | User: albertjean@gmail.com | Status: FAILED | Reason: Wrong password
+[2025-12-21 20:08:56] IP: 190.115.155.131 | User: albertjean@gmail.com | Status: FAILED | Reason: Wrong password
+[2025-12-22 21:03:53] IP: 200.113.193.65 | User: albertjean@gmail.com | Status: FAILED | Reason: Wrong password
+[2025-12-23 14:20:57] IP: 200.113.193.65 | User: admin | Status: SUCCESS | Reason: Successful login
+[2025-12-23 17:54:31] IP: 200.113.193.65 | User: plaisirrubly2001@gmail.com | Status: SUCCESS | Reason: Successful login via Google
+[2025-12-23 17:54:48] IP: 200.113.193.65 | User: rplai001 | Status: SUCCESS | Reason: Logout

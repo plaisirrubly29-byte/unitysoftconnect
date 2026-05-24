@@ -1,0 +1,259 @@
+/* High DPI Display Fixes for TransInter */
+/* This file addresses display issues when Windows DPI scaling is set to 150% or higher */
+
+/* Global box sizing fix */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* Base high DPI fixes */
+@media (-webkit-min-device-pixel-ratio: 1.5), (min-resolution: 144dpi) {
+  /* Reset problematic margins and padding */
+  body, html {
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  /* Ensure proper box sizing */
+  *, *:before, *:after {
+    box-sizing: border-box;
+  }
+  
+  /* Fix container widths */
+  .container {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  /* Header fixes */
+  .header {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  .header-content {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: 0 auto;
+  }
+  
+  /* Navigation fixes */
+  .nav-links {
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+  }
+  
+  .nav-links a {
+    padding: 10px 15px;
+    font-size: 1rem;
+  }
+  
+  /* Auth buttons fixes */
+  .auth-buttons {
+    margin: 0;
+    padding: 0;
+    gap: 15px;
+  }
+  
+  /* Hero section fixes */
+  .hero {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  .hero-content {
+    max-width: 100%;
+    padding: 30px;
+    margin: 0;
+  }
+  
+  /* Search section fixes */
+  .search-section {
+    width: calc(100% - 30px);
+    max-width: 100%;
+    margin: -60px 0 50px;
+    padding: 25px;
+  }
+  
+  /* Card grid fixes */
+  .card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  /* Feature grid fixes */
+  .feature-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  /* Table fixes */
+  table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+  }
+  
+  th, td {
+    word-wrap: break-word;
+    padding: 12px 8px;
+  }
+  
+  /* Flex container fixes */
+  .main-layout {
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  .sidebar {
+    flex: 0 0 250px; /* Sidebar won't grow, can shrink, base width 250px */
+    max-width: 280px; /* Maximum width for sidebar */
+  }
+  
+  .content {
+    flex: 1 1 auto; /* Content can grow and shrink */
+    min-width: 0; /* Essential for flex children to shrink properly */
+  }
+  
+  /* Form fixes */
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-control {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+  }
+  
+  /* Button fixes */
+  .btn {
+    padding: 12px 20px;
+    font-size: 1rem;
+    min-width: 120px;
+  }
+  
+  /* Modal fixes */
+  .modal-content {
+    width: 90%;
+    max-width: 500px;
+    margin: auto;
+  }
+  
+  /* Footer fixes */
+  footer {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  .footer-content {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin: 0;
+  }
+  
+
+}
+
+/* Even higher DPI fixes for 200% scaling */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .header-content {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  
+  .nav-links {
+    gap: 15px;
+  }
+  
+  .nav-links a {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+  
+  .auth-buttons {
+    gap: 10px;
+  }
+  
+  .hero-content {
+    padding: 20px;
+  }
+  
+  .search-section {
+    margin: -50px 0 40px;
+    padding: 20px;
+  }
+  
+  .card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+  }
+  
+  .feature-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+  }
+  
+  .form-control {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+  
+  .btn {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+    min-width: 100px;
+  }
+  
+  .footer-content {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  
+
+}
+
+
+
+/* Ensure proper rendering on high DPI displays */
+img {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+/* Fix for text rendering on high DPI */
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

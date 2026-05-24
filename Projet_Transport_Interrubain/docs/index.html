@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation TransInter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            background-color: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        header {
+            background: #003366;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        h1, h2, h3 {
+            color: #003366;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #003366;
+            color: white;
+        }
+        ul {
+            margin: 10px 0;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .toc {
+            background-color: #f0f8ff;
+            padding: 15px;
+            border-left: 4px solid #003366;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📘 Modèle de Conception – Version 1.0</h1>
+        <p>Projet : TransInter</p>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <h2>Informations sur le document</h2>
+            <p><strong>Date :</strong> 03 novembre 2025</p>
+            <p><strong>Identifiant du document :</strong> MC-TRANSINTER-01</p>
+            <p><strong>Auteurs :</strong> LOUIS Rosemond & DELNE Wuidsson</p>
+            <p><strong>Organisation :</strong> Nerds TransInter</p>
+        </div>
+
+        <div class="section">
+            <h2>Historique des révisions</h2>
+            <table>
+                <tr>
+                    <th>Date</th>
+                    <th>Version</th>
+                    <th>Description</th>
+                    <th>Auteur</th>
+                </tr>
+                <tr>
+                    <td>03/11/2025</td>
+                    <td>1.0</td>
+                    <td>Première version du modèle de conception</td>
+                    <td>Louis Rosemond, Wuidsson Delne</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section toc">
+            <h2>Table des matières</h2>
+            <ul>
+                <li><a href="#introduction">1. Introduction</a></li>
+                <li><a href="#diagrammes-sequence">2. Diagrammes de séquence</a></li>
+                <li><a href="#diagramme-classes">3. Diagramme de classes</a></li>
+            </ul>
+        </div>
+
+        <div id="introduction" class="section">
+            <h2>1. Introduction</h2>
+            
+            <h3>1.1. But</h3>
+            <p>Ce document présente le <strong>modèle de conception</strong> du projet <strong>TransInter</strong>, une application de gestion de transport interurbain.</p>
+            <p>Il décrit :</p>
+            <ul>
+                <li>les <strong>interactions système</strong> à travers des <strong>diagrammes de séquence</strong> (comportement du système),</li>
+                <li>les <strong>structures logicielles</strong> via des <strong>diagrammes de classes UML</strong> (architecture du code et des entités).</li>
+            </ul>
+
+            <h3>1.2. Portée</h3>
+            <p>Le modèle couvre les <strong>fonctionnalités de base</strong> de la première itération :</p>
+            <ul>
+                <li>Authentification des utilisateurs,</li>
+                <li>Ajout de compagnies de transport,</li>
+                <li>Ajout d'utilisateurs liés à une compagnie,</li>
+                <li>Planification des trajets.</li>
+            </ul>
+            <p>Il sert de <strong>référence technique</strong> pour le développement et les tests du système TransInter.</p>
+
+            <h3>1.3. Définitions, acronymes et abréviations</h3>
+            <table>
+                <tr>
+                    <th>Terme</th>
+                    <th>Définition</th>
+                </tr>
+                <tr>
+                    <td><strong>CU</strong></td>
+                    <td>Cas d'Utilisation</td>
+                </tr>
+                <tr>
+                    <td><strong>DSS</strong></td>
+                    <td>Diagramme de Séquence Système</td>
+                </tr>
+                <tr>
+                    <td><strong>RUP</strong></td>
+                    <td>Rational Unified Process</td>
+                </tr>
+                <tr>
+                    <td><strong>Agent</strong></td>
+                    <td>Employé autorisé à gérer les compagnies et utilisateurs</td>
+                </tr>
+                <tr>
+                    <td><strong>Passager</strong></td>
+                    <td>Utilisateur final qui réserve un billet</td>
+                </tr>
+                <tr>
+                    <td><strong>Chauffeur</strong></td>
+                    <td>Conducteur assigné à un trajet</td>
+                </tr>
+            </table>
+
+            <h3>1.4. Références</h3>
+            <ul>
+                <li>Spécification des Cas d'Utilisation – Itération 1</li>
+                <li>Diagrammes UML – Modèle du Domaine</li>
+                <li>Script SQL – Base TransInter v1.0</li>
+                <li>Glossaire du projet TransInter</li>
+            </ul>
+
+            <h3>1.5. Vue d'ensemble</h3>
+            <p>Le document contient :</p>
+            <ul>
+                <li>Des <strong>diagrammes de séquence</strong> pour les opérations clés du système (authentification, ajout, gestion),</li>
+                <li>Un <strong>diagramme de classes</strong> présentant les entités métier, leurs attributs, et leurs relations.</li>
+            </ul>
+        </div>
+
+        <div id="diagrammes-sequence" class="section">
+            <h2>2. Diagrammes de Séquence (explication textuelle)</h2>
+
+            <h3>2.1. CU00 – Authentifier</h3>
+            <p><strong>Objectif :</strong> permettre à un utilisateur de se connecter de manière sécurisée.</p>
+
+            <h4>Scénario principal (succès avec contrôle de tentatives)</h4>
+            <ol>
+                <li>L'utilisateur accède à la page de connexion.</li>
+                <li>Le système affiche le formulaire d'authentification.</li>
+                <li>L'utilisateur saisit son email et mot de passe.</li>
+                <li>Il clique sur <strong>« Se connecter »</strong>.</li>
+                <li>Le système vérifie la complétude des champs.</li>
+                <li>Le système cherche l'email dans la base.</li>
+                <li>Le mot de passe est comparé avec celui enregistré.</li>
+                <li>Si les identifiants sont valides :
+                    <ul>
+                        <li>Le système vérifie que le compte est <strong>actif</strong>.</li>
+                        <li>Une <strong>session</strong> est créée.</li>
+                        <li>L'utilisateur est <strong>redirigé vers son tableau de bord</strong>.</li>
+                        <li>Un <strong>message de bienvenue</strong> s'affiche.</li>
+                    </ul>
+                </li>
+                <li>Si les identifiants sont invalides :
+                    <ul>
+                        <li>Le système <strong>incrémente le compteur d'échecs</strong>.</li>
+                        <li>Si le nombre de tentatives &lt; 3 → affiche un message d'erreur.</li>
+                        <li>Si le nombre de tentatives = 3 → le compte est <strong>bloqué</strong> et un message d'échec s'affiche.</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <h3>2.2. CU01 – Ajouter une compagnie</h3>
+            <p><strong>Objectif :</strong> permettre à l'administrateur d'enregistrer une nouvelle compagnie.</p>
+
+            <h4>Scénario principal (succès)</h4>
+            <ol>
+                <li>L'administrateur ouvre la page de gestion des compagnies.</li>
+                <li>Il clique sur <strong>« Ajouter une compagnie »</strong>.</li>
+                <li>Il saisit les informations :
+                    <ul>
+                        <li>Nom de la compagnie</li>
+                        <li>Adresse</li>
+                        <li>Téléphone</li>
+                        <li>Email</li>
+                        <li>Trajet global (zone ou itinéraire principal couvert)</li>
+                    </ul>
+                </li>
+                <li>Le système <strong>valide</strong> les champs.</li>
+                <li>Le système <strong>enregistre</strong> les données et affiche une <strong>confirmation</strong>.</li>
+            </ol>
+
+            <h3>2.3. CU03 – Ajouter un utilisateur</h3>
+            <p><strong>Objectif :</strong> permettre à un agent de créer un nouveau compte utilisateur.</p>
+
+            <h4>Scénario principal (succès)</h4>
+            <ol>
+                <li>L'agent accède à la section <strong>gestion des utilisateurs</strong>.</li>
+                <li>Il clique sur <strong>« Ajouter un utilisateur »</strong>.</li>
+                <li>Il saisit :
+                    <ul>
+                        <li>Nom</li>
+                        <li>Email</li>
+                        <li>Mot de passe</li>
+                        <li>Rôle (admin, compagnie, passager)</li>
+                        <li>Compagnie associée</li>
+                    </ul>
+                </li>
+                <li>Le système <strong>valide les données</strong>.</li>
+                <li>Le système <strong>enregistre</strong> l'utilisateur dans la base.</li>
+                <li>Une <strong>confirmation</strong> s'affiche.</li>
+            </ol>
+        </div>
+
+        <div id="diagramme-classes" class="section">
+            <h2>3. Diagramme de Classes (description textuelle)</h2>
+            <p>Le <strong>diagramme UML</strong> comprend les principales entités du système TransInter.</p>
+
+            <h3>Classes et Attributs</h3>
+
+            <h4>Utilisateur</h4>
+            <ul>
+                <li>id_utilisateur</li>
+                <li>nom</li>
+                <li>email</li>
+                <li>mot_de_passe</li>
+                <li>rôle (admin, compagnie)</li>
+                <li>statut (actif/inactif)</li>
+                <li>id_compagnie (clé étrangère)</li>
+            </ul>
+
+            <h4>Compagnie</h4>
+            <ul>
+                <li>id_compagnie</li>
+                <li>nom</li>
+                <li>adresse</li>
+                <li>téléphone</li>
+                <li>email</li>
+                <li>trajet_global</li>
+            </ul>
+
+            <h4>Véhicule</h4>
+            <ul>
+                <li>id_vehicule</li>
+                <li>type</li>
+                <li>capacité</li>
+                <li>immatriculation</li>
+                <li>id_compagnie</li>
+            </ul>
+
+            <h4>Trajet</h4>
+            <ul>
+                <li>id_trajet</li>
+                <li>ville_depart</li>
+                <li>ville_arrivee</li>
+                <li>prix</li>
+                <li>id_compagnie</li>
+            </ul>
+
+            <h4>Horaire</h4>
+            <ul>
+                <li>id_horaire</li>
+                <li>date</li>
+                <li>heure_depart</li>
+                <li>heure_arrivee</li>
+                <li>id_trajet</li>
+            </ul>
+
+            <h4>Planification</h4>
+            <ul>
+                <li>id_planification</li>
+                <li>id_trajet</li>
+                <li>id_horaire</li>
+                <li>statut</li>
+            </ul>
+
+            <h4>Affectation</h4>
+            <ul>
+                <li>id_affectation</li>
+                <li>id_vehicule</li>
+                <li>id_trajet</li>
+                <li>date_affectation</li>
+            </ul>
+
+            <h3>Associations et Multiplicités</h3>
+            <ul>
+                <li><strong>Utilisateur → Compagnie</strong> : 0..1</li>
+                <li><strong>Compagnie → Utilisateurs</strong> : 1 → *</li>
+                <li><strong>Compagnie → Trajets</strong> : 1 → *</li>
+                <li><strong>Trajet → Horaires</strong> : 1 → *</li>
+                <li><strong>Planification → Trajet</strong> : 1 → 1</li>
+                <li><strong>Planification → Horaire</strong> : 1 → 1</li>
+                <li><strong>Véhicule → Affectations</strong> : 1 → *</li>
+                <li><strong>Affectation → Trajet</strong> : 1 → 1</li>
+                <li><strong>Affectation → Véhicule</strong> : 1 → 1</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Résumé global</h2>
+            <p>Le document de conception TransInter définit :</p>
+            <ul>
+                <li>Les <strong>fonctionnalités essentielles</strong> (connexion, gestion des compagnies, utilisateurs, trajets),</li>
+                <li>Les <strong>interactions utilisateur-système</strong>,</li>
+                <li>Le <strong>modèle de données UML</strong> décrivant les entités principales et leurs relations.</li>
+            </ul>
+            <p>Ce modèle sert de <strong>base technique</strong> pour le développement de l'application TransInter — une plateforme centralisée de gestion du transport interurbain.</p>
+        </div>
+    </div>
+</body>
+</html>

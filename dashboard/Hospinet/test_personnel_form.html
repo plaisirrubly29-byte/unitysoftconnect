@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test - Formulaire Personnel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container py-5">
+        <h2 class="mb-4">Test - Gestion Catégorie et Fonction</h2>
+        
+        <div class="card">
+            <div class="card-body">
+                <div class="row">
+                    <!-- Catégorie -->
+                    <div class="col-md-4 mb-4">
+                        <label for="categorie" class="form-label fw-bold">Catégorie <span class="text-danger">*</span></label>
+                        <select class="form-select" id="categorie" required>
+                            <option value="">-- Sélectionner --</option>
+                            <option value="Médical">Médical</option>
+                            <option value="Paramédical">Paramédical</option>
+                            <option value="Administratif">Administratif</option>
+                            <option value="Technique">Technique</option>
+                            <option value="Logistique">Logistique</option>
+                            <option value="Autre">Autre</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Fonction -->
+                    <div class="col-md-4 mb-4">
+                        <label for="fonction" class="form-label fw-bold">Fonction <span class="text-danger">*</span></label>
+                        <select class="form-select" id="fonction" required disabled>
+                            <option value="">-- Sélectionnez d'abord une catégorie --</option>
+                            <option value="Médecin">Médecin</option>
+                            <option value="Infirmier">Infirmier</option>
+                            <option value="Aide-soignant">Aide-soignant</option>
+                            <option value="Sage-femme">Sage-femme</option>
+                            <option value="Pharmacien">Pharmacien</option>
+                            <option value="Laborantin">Laborantin</option>
+                            <option value="Radiologue">Radiologue</option>
+                            <option value="Secrétaire médicale">Secrétaire médicale</option>
+                            <option value="Comptable">Comptable</option>
+                            <option value="Agent d'entretien">Agent d'entretien</option>
+                            <option value="Chauffeur">Chauffeur</option>
+                            <option value="Agent de sécurité">Agent de sécurité</option>
+                            <option value="Directeur">Directeur</option>
+                            <option value="Administrateur">Administrateur</option>
+                            <option value="Autre">Autre</option>
+                        </select>
+                    </div>
+                    
+                    <!-- Autre fonction (personnalisée) -->
+                    <div class="col-md-4 mb-4" id="autre_fonction_container" style="display: none;">
+                        <label for="autre_fonction" class="form-label fw-bold">Précisez la fonction <span class="text-danger">*</span></label>
+                        <input type="text" class="form-control" id="autre_fonction" placeholder="Entrez la fonction personnalisée">
+                        <small class="text-muted">Cette fonction n'est pas dans la liste standard</small>
+                    </div>
+                </div>
+                
+                <div class="alert alert-info mt-3" id="result" style="display: none;"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const categorie = document.getElementById('categorie');
+            const fonction = document.getElementById('fonction');
+            const autreFonctionContainer = document.getElementById('autre_fonction_container');
+            const autreFonctionInput = document.getElementById('autre_fonction');
+            const result = document.getElementById('result');
+            
+            // Gestion Catégorie -> Fonction
+            categorie.addEventListener('change', function() {
+                if (this.value) {
+                    fonction.disabled = false;
+                    fonction.querySelector('option[value=""]').textContent = '-- Sélectionner --';
+                    result.style.display = 'block';
+                    result.innerHTML = '<i class="fas fa-check-circle me-2"></i><strong>Catégorie sélectionnée :</strong> ' + this.value + '<br><small>Le champ Fonction est maintenant activé.</small>';
+                } else {
+                    fonction.disabled = true;
+                    fonction.value = '';
+                    fonction.querySelector('option[value=""]').textContent = '-- Sélectionnez d\'abord une catégorie --';
+                    autreFonctionContainer.style.display = 'none';
+                    autreFonctionInput.value = '';
+                    autreFonctionInput.removeAttribute('required');
+                    result.style.display = 'none';
+                }
+            });
+            
+            // Gestion Fonction -> Autre fonction
+            fonction.addEventListener('change', function() {
+                if (this.value === 'Autre') {
+                    autreFonctionContainer.style.display = 'block';
+                    autreFonctionInput.setAttribute('required', 'required');
+                    result.innerHTML = '<i class="fas fa-info-circle me-2"></i><strong>Fonction "Autre" sélectionnée</strong><br><small>Veuillez préciser la fonction personnalisée dans le champ à droite.</small>';
+                } else if (this.value) {
+                    autreFonctionContainer.style.display = 'none';
+                    autreFonctionInput.value = '';
+                    autreFonctionInput.removeAttribute('required');
+                    result.innerHTML = '<i class="fas fa-check-circle me-2"></i><strong>Fonction sélectionnée :</strong> ' + this.value;
+                } else {
+                    autreFonctionContainer.style.display = 'none';
+                    autreFonctionInput.value = '';
+                    autreFonctionInput.removeAttribute('required');
+                }
+            });
+            
+            // Affichage en temps réel de la fonction personnalisée
+            autreFonctionInput.addEventListener('input', function() {
+                if (this.value.trim()) {
+                    result.innerHTML = '<i class="fas fa-check-circle me-2"></i><strong>Fonction personnalisée :</strong> ' + this.value;
+                }
+            });
+        });
+    </script>
+</body>
+</html>

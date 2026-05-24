@@ -1,0 +1,8 @@
+========== DIAGNOSTIC DASHBOARD SECRETAIRE ==========
+Session de diagnostic démarrée
+
+[2026-01-17 09:05:50] IP: ::1 | User: wuid001 | Status: SUCCESS | Reason: Logout
+[2026-01-17 09:06:01] IP: ::1 | User: wuid001 | Status: SUCCESS | Reason: Successful login
+[2026-01-17 09:23:54] IP: 200.113.193.65 | User: admin | Status: SUCCESS | Reason: Successful login
+[2026-01-17 12:23:49] IP: 190.115.174.5 | User: rosemond.louis | Status: SUCCESS | Reason: Successful login
+[2026-01-20 03:29:13] IP: ::1 | User: admin | Status: SUCCESS | Reason: Logout

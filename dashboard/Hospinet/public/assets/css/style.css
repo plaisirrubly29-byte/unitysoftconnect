@@ -1,0 +1,7 @@
+/* public/assets/css/style.css */
+body { font-family: "Poppins", Arial, sans-serif; background-color:#f8f9fa; color:#222; scroll-behavior:smooth; }
+.hero-overlay{pointer-events:none;}
+.service-card { border-radius:12px; transition: transform .25s ease, box-shadow .25s ease; }
+.service-card:hover { transform:translateY(-8px); box-shadow:0 10px 30px rgba(0,0,0,.08); }
+@media (min-width:992px) { header.navbar{height:72px;} }
+#hero { min-height:60vh; background-size:cover; background-position:center; position:relative; }
